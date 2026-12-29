@@ -1,5 +1,14 @@
 # Orcgen
 
+> [!WARNING]
+> **Orcgen is no longer maintained.** v2.0.4 is the last release. Published versions keep working, but there will be no fixes or new features.
+>
+> Use one of these instead:
+>
+> - [chromedp](https://github.com/chromedp/chromedp): control Chrome from Go, including PDF and screenshot output.
+> - [Gotenberg](https://gotenberg.dev): a Docker API that converts HTML and URLs to PDF.
+> - [Playwright CLI](https://playwright.dev/agent-cli/commands/screenshots-pdf): PDFs and screenshots from the command line.
+
 Orcgen is a Go package that enables an easy-to-use conversion of web pages and HTML content to various file formats like PDF, PNG, and JPEG.
 The underlying implementation uses the [Rod library](https://github.com/go-rod/rod) for the page conversion.
 
@@ -68,7 +77,3 @@ Then you can import it in your Go code:
 The package comes with examples that demonstrate the usage of the various functions and features provided by Orcgen. It's the way-to-go if you're trying to use this package for the first time.
 
 You can see more in [examples_test.go](https://github.com/luabagg/orcgen/tree/main/examples_test.go) page.
-
-## Contributors
-
-This project is an open-source project, and contributions from other developers are welcome. If you encounter any issues or have suggestions for improvement, please submit them on the project's GitHub page.
