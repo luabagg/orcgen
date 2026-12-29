@@ -1,3 +1,4 @@
+// Deprecated: not maintained. Use github.com/chromedp/chromedp. See https://github.com/luabagg/orcgen.
 module github.com/luabagg/orcgen/v2
 
 go 1.22.2
